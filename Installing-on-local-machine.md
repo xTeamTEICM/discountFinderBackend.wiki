@@ -9,6 +9,6 @@ Open the terminal or cmd run those commands <br />
 `git clone https://github.com/xTEAMTEICM/discountFinderBackend` <br />
 `cd discountFinderBackend` <br />
 `git checkout dev` <br />
-`php composer install` <br />
+`php composer.phar install` <br />
 `php artisan passport:keys` <br />
 `php artisan serve --host [HOST/IP] --port [PORT]` <br />
