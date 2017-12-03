@@ -14,4 +14,4 @@ Open the terminal or cmd run those commands <br />
 `git checkout dev` <br />
 `php composer install` <br />
 `php artisan passport:keys` <br />
-`php server --host [HOST/IP] --port [PORT]` <br />
+`php artisan serve --host [HOST/IP] --port [PORT]` <br />
