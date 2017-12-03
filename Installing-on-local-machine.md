@@ -1,7 +1,7 @@
 You must have installed those tools on your pc
 * Git (CMD or Terminal)
-* XAMPP
-* Composer
+* [XAMPP](https://www.apachefriends.org/xampp-files/7.1.11/xampp-win32-7.1.11-0-VC14-installer.exe)
+* [Composer](https://getcomposer.org/Composer-Setup.exe)
 
 [ You must add the app/bin files from php into the system's path, you must can run the php from cmd or terminal ]
 
